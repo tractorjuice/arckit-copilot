@@ -9,7 +9,7 @@ are in `.github/prompts/arckit-*.prompt.md` (type `/` in Copilot Chat).
 - Use `bash .arckit/scripts/bash/create-project.sh --json` to create numbered project dirs
 - Use `node .arckit/scripts/generate-document-id.mjs` for document IDs (e.g., ARC-001-REQ-v1.0)
 - Templates are in `.arckit/templates/` (custom overrides in `.arckit/templates-custom/`)
-- Always write large documents to files (avoid output token limits)
+- Always write large documents to files, not into the reply
 - Show only a summary to the user after generating artifacts
 
 ## Document ID Format
